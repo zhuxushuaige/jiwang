@@ -1,0 +1,18 @@
+--- a/artifact/scripts/run_core_28_casewise.sh
++++ b/artifact/scripts/run_core_28_casewise.sh
+@@ -24,12 +24,13 @@
+   fi
+ done
+ 
+-mapfile -t BENCHES < <(
++BENCH_LIST=$(
+   "${PYTHON}" "${ROOT}/src/dslc/bench/run_e2e_ablations.py" --list |
+     sed -n 's|.*benchmarks/specs/bench/\([^/()]*\)\.prop.*|\1|p'
+ )
++mapfile -t BENCHES <<< "$BENCH_LIST"
+ 
+-if [[ "${#BENCHES[@]}" -eq 0 ]]; then
++if [[ -z "$BENCH_LIST" ]]; then
+   echo "no benchmarks discovered from run_e2e_ablations.py --list" >&2
+   exit 1
+ fi

@@ -1,0 +1,8 @@
+component	repository	commit	scope
+procurator	https://github.com/sngroup-xmu/Procurator.git	2969a3e048ce60e0a3bb375673750efc68061968	Verifier, benchmark programs and core-28 suite
+table2-original	https://github.com/sngroup-xmu/Procurator.git	004f6c5d34aa8de12275843961dfe3db28f84ce4	benchmarks/specs/table2 and artifact/evidence/table2_runs.csv
+table2-reconstructed	https://github.com/sngroup-xmu/Procurator.git	5a1b29adb7199f10e0b678092fd8adf244a88f1f	R1/W1 inputs and Table 2 driver
+p4ltl-translator	https://github.com/NV-ThuFV/P4LTL-Translator.git	8b2c71e8cce5e6af794fbabbb34a62570201a902	P4TV frontend
+p4ltl-validator	https://github.com/NV-ThuFV/P4LTL-Validator.git	4c82b3b562c27e61783c7b23f3ef785cd01aa25b	P4TV backend
+p4tv	https://github.com/NV-ThuFV/P4TV.git	06afe1691e4a43ba70bea3e283b1243571338411	Frontend/backend setup reference
+ultimate-gemcutter	https://github.com/ultimate-pa/ultimate/releases/tag/v0.3.1	v0.3.1	UltimateGemCutter-linux.zip SHA-256 6c9f663bd00758185baaf2878a44891c53d7a0d5ac2193113d95752eb0453b16

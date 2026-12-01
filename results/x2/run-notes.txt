@@ -1,0 +1,19 @@
+X2 checks the P4xos acceptor round-equality assertion. The four source inputs
+match the author archive, as recorded in x2-input-provenance.txt. For P4TV
+the archived mutation replaces the original comparison with equality.
+P4TV translator commit 8b2c71e8cce5e6af794fbabbb34a62570201a902
+P4TV validator commit 4c82b3b562c27e61783c7b23f3ef785cd01aa25b
+Procurator source commit 2969a3e048ce60e0a3bb375673750efc68061968
+
+The server row uses one sequential run per tool, pinned to CPU 0 at normal
+priority. P4TV elapsed time includes P4-to-Boogie translation and LTL
+verification. Procurator elapsed time includes translation, solver time,
+and its counterexample-witness rerun. The separate procurator directory
+records the result with its default scheduling wrapper enabled.
+
+P4TV's public frontend generated malformed Boogie when given the static
+table entry file. The failed attempt is in p4tv-static-entry-attempt.
+The successful P4TV run uses its standard comparator setup with P4LTL
+register initialization. Procurator reads the static table entries and
+the input and step bounds in the author-provided X2 specification.
+The author row reports the elapsed times in the archived Table 2 data.

@@ -1,0 +1,32 @@
+case,tool,variant,author_status,author_seconds,local_status,local_seconds,local_log,detail
+N2,p4tv,up4ltl,SAFE,33.37,SAFE,46.58,table2-remaining/N2/p4tv/up4ltl/verify.log,Within the selected tool model and bounds
+N2,procurator,prune_on,SAFE,15.28,SAFE,13.55,table2-remaining/N2/procurator/prune_on/verify.log,Within the selected tool model and bounds
+N2,procurator,prune_off,SAFE,16.41,SAFE,13.71,table2-remaining/N2/procurator/prune_off/verify.log,Within the selected tool model and bounds
+N1,p4tv,up4ltl,SAFE,72.34,SAFE,85.96,table2-remaining/N1/p4tv/up4ltl/verify.log,Within the selected tool model and bounds
+N1,procurator,prune_on,SAFE,26.29,SAFE,21.46,table2-remaining/N1/procurator/prune_on/verify.log,Within the selected tool model and bounds
+N1,procurator,prune_off,SAFE,32.12,SAFE,27.53,table2-remaining/N1/procurator/prune_off/verify.log,Within the selected tool model and bounds
+N3,p4tv,up4ltl,TIMEOUT,,NOT_RUN,,,Archived P4TV property and invocation are unavailable
+N3,p4tv,ultimate_safety,UNSAFE,4.78,NOT_RUN,,,Archived fallback command and exact settings are unavailable
+N3,procurator,prune_on,UNSAFE,26.18,UNSAFE,22.07,table2-remaining/N3/procurator/prune_on/verify.log,Counterexample witness rerun passed
+N3,procurator,prune_off,UNSAFE,28.15,UNSAFE,24.74,table2-remaining/N3/procurator/prune_off/verify.log,Counterexample witness rerun passed
+X1,p4tv,up4ltl,UNKNOWN,28.74,UNKNOWN,43.95,table2-remaining/X1/p4tv/up4ltl/verify.log,SMTInterpol sanity check failed
+X1,p4tv,ultimate_safety,SAFE,71.9,NOT_RUN,,,Archived fallback command and exact settings are unavailable
+X1,procurator,prune_on,SAFE,55.84,SAFE,30.82,table2-remaining/X1/procurator/prune_on/verify.log,Within the selected tool model and bounds
+X1,procurator,prune_off,SAFE,174.62,SAFE,141.94,table2-remaining/X1/procurator/prune_off/verify.log,Within the selected tool model and bounds
+X2,p4tv,up4ltl,UNSAFE,237.72,UNSAFE,158.35,table2-x2/p4tv/verify.log,Counterexample found
+X2,procurator,prune_on,UNSAFE,26.01,UNSAFE,19.49,table2-x2/procurator-matched-scheduling/verify.log,Counterexample witness rerun passed
+X2,procurator,prune_off,UNSAFE,29.6,UNSAFE,47.62,table2-remaining/X2/procurator/prune_off/verify.log,Counterexample witness rerun passed
+X3,p4tv,up4ltl,UNSAFE,173.74,UNSAFE,126.95,table2-remaining/X3/p4tv/up4ltl/verify.log,Counterexample found
+X3,procurator,prune_on,UNSAFE,28.95,UNSAFE,22.62,table2-remaining/X3/procurator/prune_on/verify.log,Counterexample witness rerun passed
+X3,procurator,prune_off,UNSAFE,29.73,UNSAFE,29.55,table2-remaining/X3/procurator/prune_off/verify.log,Counterexample witness rerun passed
+R1,p4tv,up4ltl,UNSAFE,29.19,UNSAFE,40.78,table2-remaining/R1/p4tv/up4ltl/verify.log,Counterexample found
+R1,procurator,all,SKIPPED,,SKIPPED,,,The authors skipped the original R1 Procurator run
+W1,p4tv,all,SKIPPED,,SKIPPED,,,The authors skipped P4TV for W1
+W1,procurator,prune_on_wrap_auto,UNSAFE,57.66,UNSAFE,47.59,table2-remaining/W1/procurator/prune_on_wrap_auto/verify.log,Wraparound manifest certified
+W1,procurator,prune_on_wrap_off,TIMEOUT,,TIMEOUT,690.77,table2-remaining/W1/procurator/prune_on_wrap_off/verify.log,2026-12-01T00:35:41+08:00 outer watchdog fired at 691 seconds; the solver timeout was 600 seconds
+W1,procurator,prune_off_wrap_auto,UNSAFE,93.32,UNSAFE,48.82,table2-remaining/W1/procurator/prune_off_wrap_auto/verify.log,Wraparound manifest certified
+W1,procurator,prune_off_wrap_off,TIMEOUT,,TIMEOUT,607.55,table2-remaining/W1/procurator/prune_off_wrap_off/verify.log,2026-12-01T00:45:48+08:00 outer watchdog fired at 607 seconds; the solver timeout was 600 seconds
+R1,procurator,reconstructed,NOT_RUN,,SAFE,13.12,table2-remaining/R1/procurator/reconstructed/verify.log,Within the selected tool model and bounds
+R1,procurator,reconstructed_negative_control,NOT_RUN,,UNSAFE,24.34,table2-remaining/R1/procurator/reconstructed_negative_control/verify.log,Counterexample witness rerun passed
+X1,p4tv,safety_reconstruction,NOT_RUN,,SAFE,93.83,table2-remaining/X1/p4tv/safety-reconstruction/round-safety/verify.log,Within the selected tool model and bounds
+X1,p4tv,safety_reconstruction_reachability,NOT_RUN,,UNSAFE,5.31,table2-remaining/X1/p4tv/safety-reconstruction/reachable-step/verify.log,Counterexample found

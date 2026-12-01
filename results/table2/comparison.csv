@@ -1,0 +1,9 @@
+case,local_procurator_status,local_procurator_seconds,local_p4tv_status,local_p4tv_seconds,local_observed_time_ratio,author_procurator_status,author_procurator_seconds,author_p4tv_status,author_p4tv_seconds
+N2,SAFE,13.55,SAFE,46.58,3.4376,SAFE,15.28,SAFE,33.37
+N1,SAFE,21.46,SAFE,85.96,4.0056,SAFE,26.29,SAFE,72.34
+N3,UNSAFE,22.07,NOT_RUN,,,UNSAFE,26.18,TIMEOUT,
+X1,SAFE,30.82,UNKNOWN,43.95,,SAFE,55.84,UNKNOWN,28.74
+X2,UNSAFE,19.49,UNSAFE,158.35,8.1247,UNSAFE,26.01,UNSAFE,237.72
+X3,UNSAFE,22.62,UNSAFE,126.95,5.6123,UNSAFE,28.95,UNSAFE,173.74
+R1,SAFE,13.12,UNSAFE,40.78,,SKIPPED,,UNSAFE,29.19
+W1,UNSAFE,47.59,SKIPPED,,,UNSAFE,57.66,SKIPPED,

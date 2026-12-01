@@ -1,0 +1,3 @@
+case,measurement,p4tv_result,procurator_result,p4tv_seconds,procurator_seconds,p4tv_over_procurator
+X2,author_archive,UNSAFE,UNSAFE,237.72,26.01,9.1396
+X2,server_cpu0_end_to_end,UNSAFE,UNSAFE,158.35,19.49,8.1247

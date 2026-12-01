@@ -1,0 +1,9 @@
+spec,category,mode,status,sanity,wall_seconds
+benchmarks/specs/bench/distcache_p2c_spineload_wraparound_bug.prop,wraparound,slicing,UNSAFE,OK,2026.9095132739994
+benchmarks/specs/bench/distcache_p2c_spineload_wraparound_bug.prop,wraparound,noslicing,UNSAFE,OK,1871.4728251390006
+benchmarks/specs/bench/distcache_p2c_wraparound_bug.prop,wraparound,slicing,UNSAFE,OK,205.84348786900046
+benchmarks/specs/bench/distcache_p2c_wraparound_bug.prop,wraparound,noslicing,UNSAFE,OK,258.67848254100136
+benchmarks/specs/bench/fisslock_notification_cnt_wraparound_bug.prop,wraparound,slicing,UNSAFE,OK,949.2663588060004
+benchmarks/specs/bench/fisslock_notification_cnt_wraparound_bug.prop,wraparound,noslicing,UNSAFE,OK,622.4422476259988
+benchmarks/specs/bench/netchain_wraparound_bug.prop,wraparound,slicing,UNSAFE,OK,123.05379852099941
+benchmarks/specs/bench/netchain_wraparound_bug.prop,wraparound,noslicing,UNSAFE,OK,333.2692983070001

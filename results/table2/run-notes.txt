@@ -1,0 +1,47 @@
+Table 2 local results. comparison.csv selects the primary Procurator and
+P4TV variants. variant-runs.csv includes pruning and wraparound settings,
+the archived attempts, and the location of the local logs.
+
+Sources
+N1, N2, X1 and X3 use the archived specifications and P4LTL inputs from
+Procurator 004f6c5d34aa8de12275843961dfe3db28f84ce4. R1 and W1 Procurator
+inputs are from the historical runner at 5a1b29adb7199f10e0b678092fd8adf244a88f1f.
+N3 uses the published Procurator benchmark named in that runner.
+X2 uses the results and verified input provenance from table2-x2.
+The runtime revisions are the same as in table2-x2/run-notes.txt.
+
+Execution
+Each comparison uses the same CPU core for its two engines. Independent
+cases run on separate cores. P4TV uses the standard P4LTL invocation with
+register initialization in the published property files. Static table
+entries and the bounded scheduler are supplied to Procurator by its specs.
+P4TV time includes translation, the author patch for R1, and verification.
+Procurator time includes translation, verification, and witness reruns where
+applicable. Time ratios describe the observed configurations.
+
+Exceptions
+The X1 P4TV toolchain reports UNKNOWN after an SMTInterpol sanity error.
+The N3 P4TV original property and invocation and the two external safety
+fallback invocations are not among the available source artifacts.
+For R1 the authors' patched P4TV encoding leaves recirculation stubbed.
+The reconstructed Procurator spec models the recirculated pass separately.
+The authors skipped P4TV for W1. Both W1 wrap-off runs use a 600-second
+solver cap. Raw files, tool output and layout are retained per variant.
+
+For W1, Ultimate did not return promptly after the configured 600-second
+solver limit. The external watchdog enforced termination and records the
+actual elapsed time in each timeout-watchdog.txt.
+The R1 negative control follows the author's note by changing the final
+octet in the reconstructed model from 99 to 98. The property is unchanged.
+The W1 wraparound certificate audit is in logs/w1-verify-certificates.log.
+
+X1 independent safety reconstruction
+The emitted X1 P4TV Boogie model was reused with its original entrypoint,
+register initialization and packet loop. The LTL header was removed and
+the implication (instance 0 implies the recorded assertion) was checked
+after each packet-processing call by Ultimate 0.3.1 / ReachSafety.
+The round-safety check was SAFE. An assert-false control at the same
+observation point was UNSAFE, establishing that the check is reachable.
+The translated models, commands, timings and logs are under
+X1/p4tv/safety-reconstruction. The archived X1 safety fallback remains
+a separate row because its exact command and configuration are unavailable.

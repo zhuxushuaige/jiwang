@@ -1,0 +1,20 @@
+--- a/src/dslc/utils/exec.py
++++ b/src/dslc/utils/exec.py
+@@ -1,5 +1,7 @@
+ from __future__ import annotations
+ 
++import os
++
+ 
+ def wrap_resource_limits(cmd: list[str], *, enable: bool, os_timeout_s: int) -> list[str]:
+     """
+@@ -10,7 +12,8 @@
+     if not enable:
+         return cmd
+ 
+-    wrapped = ["taskset", "-c", "0", "nice", "-n", "19", "ionice", "-c", "3"]
++    cpu = min(os.sched_getaffinity(0))
++    wrapped = ["taskset", "-c", str(cpu), "nice", "-n", "19", "ionice", "-c", "3"]
+     if os_timeout_s > 0:
+         wrapped.extend(["timeout", str(os_timeout_s)])
+     wrapped.extend(cmd)
